@@ -1,0 +1,2220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c4f10200e5f3ca6f46f01edb95a1f4bc {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-textpath@1.2.3/leaflet.textpath.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet-minimap/3.6.1/Control.MiniMap.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c4f10200e5f3ca6f46f01edb95a1f4bc" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c4f10200e5f3ca6f46f01edb95a1f4bc = L.map(
+                "map_c4f10200e5f3ca6f46f01edb95a1f4bc",
+                {
+                    center: [-33.55, -70.65],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_624bcb438e1c7e8ed1fd8077a2b01904 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_624bcb438e1c7e8ed1fd8077a2b01904.addTo(map_c4f10200e5f3ca6f46f01edb95a1f4bc);
+        
+    
+            var tile_layer_9f8ef4953a1d12b40bffe5ed8d50b697 = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "OpenStreetMap",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_9f8ef4953a1d12b40bffe5ed8d50b697.addTo(map_c4f10200e5f3ca6f46f01edb95a1f4bc);
+        
+    
+            var feature_group_a3f8c5d524b2bb17331acf7f27149ea5 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_c68cd32a4ac076218e3272b95d1297ab = L.marker(
+                [-33.5270014, -70.5974689],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_b7fa10c17651f1ee326f890db7759de7 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a5e13b950913a8d44a1e3843c9a78d16 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_44125f97f19ce5102b0a1cb8ceb30a85 = $(`<div id="html_44125f97f19ce5102b0a1cb8ceb30a85" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación VICENTE VALDES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_a5e13b950913a8d44a1e3843c9a78d16.setContent(html_44125f97f19ce5102b0a1cb8ceb30a85);
+            
+        
+
+        marker_c68cd32a4ac076218e3272b95d1297ab.bindPopup(popup_a5e13b950913a8d44a1e3843c9a78d16)
+        ;
+
+        
+    
+    
+            marker_c68cd32a4ac076218e3272b95d1297ab.bindTooltip(
+                `<div>
+                     Estación VICENTE VALDES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c68cd32a4ac076218e3272b95d1297ab.setIcon(div_icon_b7fa10c17651f1ee326f890db7759de7);
+            
+    
+            var marker_90571c868ea8af3f1f7a32976acdbacc = L.marker(
+                [-33.5199035, -70.5959646],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_13345e8645b341ff3591b89640d76f9a = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_715e1978569714cf991706e0f4efeb22 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9f3f4668800c6a5785e2fb28c04874e1 = $(`<div id="html_9f3f4668800c6a5785e2fb28c04874e1" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación VICUÑA MACKENNA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_715e1978569714cf991706e0f4efeb22.setContent(html_9f3f4668800c6a5785e2fb28c04874e1);
+            
+        
+
+        marker_90571c868ea8af3f1f7a32976acdbacc.bindPopup(popup_715e1978569714cf991706e0f4efeb22)
+        ;
+
+        
+    
+    
+            marker_90571c868ea8af3f1f7a32976acdbacc.bindTooltip(
+                `<div>
+                     Estación VICUÑA MACKENNA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_90571c868ea8af3f1f7a32976acdbacc.setIcon(div_icon_13345e8645b341ff3591b89640d76f9a);
+            
+    
+            var marker_f09c56258e2400f8c65fd6f7d8bce5d0 = L.marker(
+                [-33.4463123, -70.5718176],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_5a5e48d9cb218dbc6bc664ad6a871f70 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_47d5ce564cd6db1bcf12b1da263103e5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_02c85ae12e8faf65df0b9df7d0d05a31 = $(`<div id="html_02c85ae12e8faf65df0b9df7d0d05a31" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación SIMON BOLIVAR L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_47d5ce564cd6db1bcf12b1da263103e5.setContent(html_02c85ae12e8faf65df0b9df7d0d05a31);
+            
+        
+
+        marker_f09c56258e2400f8c65fd6f7d8bce5d0.bindPopup(popup_47d5ce564cd6db1bcf12b1da263103e5)
+        ;
+
+        
+    
+    
+            marker_f09c56258e2400f8c65fd6f7d8bce5d0.bindTooltip(
+                `<div>
+                     Estación SIMON BOLIVAR L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f09c56258e2400f8c65fd6f7d8bce5d0.setIcon(div_icon_5a5e48d9cb218dbc6bc664ad6a871f70);
+            
+    
+            var marker_3c622e5a01483432f9f1da18e12694b3 = L.marker(
+                [-33.4330826, -70.652118],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_7a8d8a68214049d829504eb6a43b755b = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_4bc587ddadf1a30f356d868beb45374e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6452e96b316146119e3244d2999fca47 = $(`<div id="html_6452e96b316146119e3244d2999fca47" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación CAL Y CANTO L3</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_4bc587ddadf1a30f356d868beb45374e.setContent(html_6452e96b316146119e3244d2999fca47);
+            
+        
+
+        marker_3c622e5a01483432f9f1da18e12694b3.bindPopup(popup_4bc587ddadf1a30f356d868beb45374e)
+        ;
+
+        
+    
+    
+            marker_3c622e5a01483432f9f1da18e12694b3.bindTooltip(
+                `<div>
+                     Estación CAL Y CANTO L3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3c622e5a01483432f9f1da18e12694b3.setIcon(div_icon_7a8d8a68214049d829504eb6a43b755b);
+            
+    
+            var marker_11297fd0495bb833e7819e9ba9ff2172 = L.marker(
+                [-33.4622943, -70.5742454],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_573838463f4a10b771763a9cb93aad91 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_60f935eec1cd6b1fd2768a795763052b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0c8396d936db12ce05ff638e583dd5a4 = $(`<div id="html_0c8396d936db12ce05ff638e583dd5a4" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LOS ORIENTALES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_60f935eec1cd6b1fd2768a795763052b.setContent(html_0c8396d936db12ce05ff638e583dd5a4);
+            
+        
+
+        marker_11297fd0495bb833e7819e9ba9ff2172.bindPopup(popup_60f935eec1cd6b1fd2768a795763052b)
+        ;
+
+        
+    
+    
+            marker_11297fd0495bb833e7819e9ba9ff2172.bindTooltip(
+                `<div>
+                     Estación LOS ORIENTALES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_11297fd0495bb833e7819e9ba9ff2172.setIcon(div_icon_573838463f4a10b771763a9cb93aad91);
+            
+    
+            var marker_e38f0e10d0ee0306eccef8e1dc18d61b = L.marker(
+                [-33.4885662, -70.5785872],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_c59cd52cfa1091bc41d43efb3a2c4c9f = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ac864b26ab5ddf0a5e4da3818f808d72 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_555ded1b5fe836a144c8ecf2880b2ad2 = $(`<div id="html_555ded1b5fe836a144c8ecf2880b2ad2" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación QUILIN L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_ac864b26ab5ddf0a5e4da3818f808d72.setContent(html_555ded1b5fe836a144c8ecf2880b2ad2);
+            
+        
+
+        marker_e38f0e10d0ee0306eccef8e1dc18d61b.bindPopup(popup_ac864b26ab5ddf0a5e4da3818f808d72)
+        ;
+
+        
+    
+    
+            marker_e38f0e10d0ee0306eccef8e1dc18d61b.bindTooltip(
+                `<div>
+                     Estación QUILIN L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e38f0e10d0ee0306eccef8e1dc18d61b.setIcon(div_icon_c59cd52cfa1091bc41d43efb3a2c4c9f);
+            
+    
+            var marker_dc01dc1f0eead0d699a53a64823a4159 = L.marker(
+                [-33.5764935, -70.5822826],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_80bd5802a4566110a6ddbac845399e3c = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_40da0417a108bce49b8d3e9674b8d886 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6604ad3901009ed9dbec3bf78bc0119a = $(`<div id="html_6604ad3901009ed9dbec3bf78bc0119a" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación HOSPITAL SOTERO DEL RÍO L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_40da0417a108bce49b8d3e9674b8d886.setContent(html_6604ad3901009ed9dbec3bf78bc0119a);
+            
+        
+
+        marker_dc01dc1f0eead0d699a53a64823a4159.bindPopup(popup_40da0417a108bce49b8d3e9674b8d886)
+        ;
+
+        
+    
+    
+            marker_dc01dc1f0eead0d699a53a64823a4159.bindTooltip(
+                `<div>
+                     Estación HOSPITAL SOTERO DEL RÍO L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dc01dc1f0eead0d699a53a64823a4159.setIcon(div_icon_80bd5802a4566110a6ddbac845399e3c);
+            
+    
+            var marker_d8c13d1fe57e6a1de7b89e627bb0f5c2 = L.marker(
+                [-33.4372566, -70.6351429],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_51e7766c3750eeeef2d501322ea69d91 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_673d17e4e829c6a3525bff89c03e2224 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_40b398698cf2a5152abeb5cdeeec2784 = $(`<div id="html_40b398698cf2a5152abeb5cdeeec2784" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación BAQUEDANO L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_673d17e4e829c6a3525bff89c03e2224.setContent(html_40b398698cf2a5152abeb5cdeeec2784);
+            
+        
+
+        marker_d8c13d1fe57e6a1de7b89e627bb0f5c2.bindPopup(popup_673d17e4e829c6a3525bff89c03e2224)
+        ;
+
+        
+    
+    
+            marker_d8c13d1fe57e6a1de7b89e627bb0f5c2.bindTooltip(
+                `<div>
+                     Estación BAQUEDANO L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d8c13d1fe57e6a1de7b89e627bb0f5c2.setIcon(div_icon_51e7766c3750eeeef2d501322ea69d91);
+            
+    
+            var marker_345432f261e717cd2e1c2248da961d20 = L.marker(
+                [-33.4835667, -70.6946318],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_89163e3a41f9813bdb8ed0a746443892 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ed4022c3c7f9626c9549611584789c5d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8f925d1c00ee0d04345d48d45bdbef97 = $(`<div id="html_8f925d1c00ee0d04345d48d45bdbef97" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación CERRILLOS L6</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_ed4022c3c7f9626c9549611584789c5d.setContent(html_8f925d1c00ee0d04345d48d45bdbef97);
+            
+        
+
+        marker_345432f261e717cd2e1c2248da961d20.bindPopup(popup_ed4022c3c7f9626c9549611584789c5d)
+        ;
+
+        
+    
+    
+            marker_345432f261e717cd2e1c2248da961d20.bindTooltip(
+                `<div>
+                     Estación CERRILLOS L6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_345432f261e717cd2e1c2248da961d20.setIcon(div_icon_89163e3a41f9813bdb8ed0a746443892);
+            
+    
+            var marker_0192d09da4564b950845a1a92b962683 = L.marker(
+                [-33.4534339, -70.5706914],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_0cbd2649b1144e923ddeab25da3bef7f = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_d1f5a2e822a8163f634390a16390093a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_051adf1b29a9894fd828322927cd319d = $(`<div id="html_051adf1b29a9894fd828322927cd319d" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PLAZA EGAÑA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_d1f5a2e822a8163f634390a16390093a.setContent(html_051adf1b29a9894fd828322927cd319d);
+            
+        
+
+        marker_0192d09da4564b950845a1a92b962683.bindPopup(popup_d1f5a2e822a8163f634390a16390093a)
+        ;
+
+        
+    
+    
+            marker_0192d09da4564b950845a1a92b962683.bindTooltip(
+                `<div>
+                     Estación PLAZA EGAÑA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0192d09da4564b950845a1a92b962683.setIcon(div_icon_0cbd2649b1144e923ddeab25da3bef7f);
+            
+    
+            var marker_1af0ec5c682a2e90bf3dcc2ef580699a = L.marker(
+                [-33.479435, -70.5788393],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_a37130be5d94aef2a999ab4f4cdbaac8 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_79723f743f20cee420bfe62265649bf9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_19c5e3a7204e81c39e0acde045ef45f2 = $(`<div id="html_19c5e3a7204e81c39e0acde045ef45f2" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LOS PRESIDENTES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_79723f743f20cee420bfe62265649bf9.setContent(html_19c5e3a7204e81c39e0acde045ef45f2);
+            
+        
+
+        marker_1af0ec5c682a2e90bf3dcc2ef580699a.bindPopup(popup_79723f743f20cee420bfe62265649bf9)
+        ;
+
+        
+    
+    
+            marker_1af0ec5c682a2e90bf3dcc2ef580699a.bindTooltip(
+                `<div>
+                     Estación LOS PRESIDENTES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1af0ec5c682a2e90bf3dcc2ef580699a.setIcon(div_icon_a37130be5d94aef2a999ab4f4cdbaac8);
+            
+    
+            var marker_3b67587eb0eb9d3b8b183478142e29ca = L.marker(
+                [-33.4447012, -70.7406618],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_7f768a48fc8f9af2955792a491029eee = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5ea3b9d91203293b790d1860828e1d89 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c82650f4cd48a07ae9911eec03f8d3ef = $(`<div id="html_c82650f4cd48a07ae9911eec03f8d3ef" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PUDAHUEL L5</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_5ea3b9d91203293b790d1860828e1d89.setContent(html_c82650f4cd48a07ae9911eec03f8d3ef);
+            
+        
+
+        marker_3b67587eb0eb9d3b8b183478142e29ca.bindPopup(popup_5ea3b9d91203293b790d1860828e1d89)
+        ;
+
+        
+    
+    
+            marker_3b67587eb0eb9d3b8b183478142e29ca.bindTooltip(
+                `<div>
+                     Estación PUDAHUEL L5
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3b67587eb0eb9d3b8b183478142e29ca.setIcon(div_icon_7f768a48fc8f9af2955792a491029eee);
+            
+    
+            var marker_2acfd8fec7f8c5c512ad921cc5d6edcf = L.marker(
+                [-33.5607269, -70.5852637],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_2ac8905adce1180df8e1f1a3a3f89543 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_9a5c1b1de4e7c385860a3f129beded56 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_62fb5156437d9da8020fdbd1a0775a7c = $(`<div id="html_62fb5156437d9da8020fdbd1a0775a7c" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LOS QUILLAYES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_9a5c1b1de4e7c385860a3f129beded56.setContent(html_62fb5156437d9da8020fdbd1a0775a7c);
+            
+        
+
+        marker_2acfd8fec7f8c5c512ad921cc5d6edcf.bindPopup(popup_9a5c1b1de4e7c385860a3f129beded56)
+        ;
+
+        
+    
+    
+            marker_2acfd8fec7f8c5c512ad921cc5d6edcf.bindTooltip(
+                `<div>
+                     Estación LOS QUILLAYES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2acfd8fec7f8c5c512ad921cc5d6edcf.setIcon(div_icon_2ac8905adce1180df8e1f1a3a3f89543);
+            
+    
+            var marker_384288e1f79b1153e93e94c8253598e6 = L.marker(
+                [-33.4988693, -70.5866958],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_66c95d7f0e8f2de0fb36a35e48cf6191 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_4eac32b6ca78b64f93e570ae70c98fe7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c2c1450823bf631f441690e12da5811b = $(`<div id="html_c2c1450823bf631f441690e12da5811b" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LAS TORRES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_4eac32b6ca78b64f93e570ae70c98fe7.setContent(html_c2c1450823bf631f441690e12da5811b);
+            
+        
+
+        marker_384288e1f79b1153e93e94c8253598e6.bindPopup(popup_4eac32b6ca78b64f93e570ae70c98fe7)
+        ;
+
+        
+    
+    
+            marker_384288e1f79b1153e93e94c8253598e6.bindTooltip(
+                `<div>
+                     Estación LAS TORRES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_384288e1f79b1153e93e94c8253598e6.setIcon(div_icon_66c95d7f0e8f2de0fb36a35e48cf6191);
+            
+    
+            var marker_498ddf59db7bbc66f0501d1d50903894 = L.marker(
+                [-33.5829212, -70.676882],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_3cee079049f5dac864d8d07a6056769c = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ad8aaf5f62ae72a309d96a51ba005b34 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_97ac161c179136da17037ae1e162534c = $(`<div id="html_97ac161c179136da17037ae1e162534c" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación HOSPITAL EL PINO L2</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_ad8aaf5f62ae72a309d96a51ba005b34.setContent(html_97ac161c179136da17037ae1e162534c);
+            
+        
+
+        marker_498ddf59db7bbc66f0501d1d50903894.bindPopup(popup_ad8aaf5f62ae72a309d96a51ba005b34)
+        ;
+
+        
+    
+    
+            marker_498ddf59db7bbc66f0501d1d50903894.bindTooltip(
+                `<div>
+                     Estación HOSPITAL EL PINO L2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_498ddf59db7bbc66f0501d1d50903894.setIcon(div_icon_3cee079049f5dac864d8d07a6056769c);
+            
+    
+            var marker_9c59693665bcdd0b217f76a685702f38 = L.marker(
+                [-33.5535356, -70.5871224],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_bb24e3323131144903c58d4f9aa50320 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_954d6395e25697ae8724642f9bb67e69 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a74ca7912026289b7c4f63acc44deb39 = $(`<div id="html_a74ca7912026289b7c4f63acc44deb39" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación SAN JOSE DE LA ESTRELLA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_954d6395e25697ae8724642f9bb67e69.setContent(html_a74ca7912026289b7c4f63acc44deb39);
+            
+        
+
+        marker_9c59693665bcdd0b217f76a685702f38.bindPopup(popup_954d6395e25697ae8724642f9bb67e69)
+        ;
+
+        
+    
+    
+            marker_9c59693665bcdd0b217f76a685702f38.bindTooltip(
+                `<div>
+                     Estación SAN JOSE DE LA ESTRELLA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9c59693665bcdd0b217f76a685702f38.setIcon(div_icon_bb24e3323131144903c58d4f9aa50320);
+            
+    
+            var marker_878810dba58b6225e451d855a172066d = L.marker(
+                [-33.4391721, -70.5732468],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_5487bb7a5700ed2e5d75a8678949c021 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_cfa53e7632cfb022eec60885d12e812f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bcc0dd5c0f63283a0bd0f485d18e6b99 = $(`<div id="html_bcc0dd5c0f63283a0bd0f485d18e6b99" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PRINCIPE DE GALES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_cfa53e7632cfb022eec60885d12e812f.setContent(html_bcc0dd5c0f63283a0bd0f485d18e6b99);
+            
+        
+
+        marker_878810dba58b6225e451d855a172066d.bindPopup(popup_cfa53e7632cfb022eec60885d12e812f)
+        ;
+
+        
+    
+    
+            marker_878810dba58b6225e451d855a172066d.bindTooltip(
+                `<div>
+                     Estación PRINCIPE DE GALES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_878810dba58b6225e451d855a172066d.setIcon(div_icon_5487bb7a5700ed2e5d75a8678949c021);
+            
+    
+            var marker_0cbe71ea0f38533c3908426c2c04196a = L.marker(
+                [-33.4187313, -70.6027613],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_7a97fc6fc964bdc7bf4b1efb0a9a7bd6 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_597bb8bb3b6bcb6839de6a6d72a96451 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_60826b379bf865f38f98c1f5ba991753 = $(`<div id="html_60826b379bf865f38f98c1f5ba991753" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación TOBALABA L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_597bb8bb3b6bcb6839de6a6d72a96451.setContent(html_60826b379bf865f38f98c1f5ba991753);
+            
+        
+
+        marker_0cbe71ea0f38533c3908426c2c04196a.bindPopup(popup_597bb8bb3b6bcb6839de6a6d72a96451)
+        ;
+
+        
+    
+    
+            marker_0cbe71ea0f38533c3908426c2c04196a.bindTooltip(
+                `<div>
+                     Estación TOBALABA L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0cbe71ea0f38533c3908426c2c04196a.setIcon(div_icon_7a97fc6fc964bdc7bf4b1efb0a9a7bd6);
+            
+    
+            var marker_a93a92c886c872c08ecbd22e81b3c782 = L.marker(
+                [-33.4176377, -70.6000074],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_f09a13ad75241e91453e8d7c13d1027e = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c072e216754e8c8fd357426970f82770 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_704ee8682cb541944bd18ce5a403fe27 = $(`<div id="html_704ee8682cb541944bd18ce5a403fe27" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación TOBALABA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_c072e216754e8c8fd357426970f82770.setContent(html_704ee8682cb541944bd18ce5a403fe27);
+            
+        
+
+        marker_a93a92c886c872c08ecbd22e81b3c782.bindPopup(popup_c072e216754e8c8fd357426970f82770)
+        ;
+
+        
+    
+    
+            marker_a93a92c886c872c08ecbd22e81b3c782.bindTooltip(
+                `<div>
+                     Estación TOBALABA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a93a92c886c872c08ecbd22e81b3c782.setIcon(div_icon_f09a13ad75241e91453e8d7c13d1027e);
+            
+    
+            var marker_14d78f524db0c71d577bbb635859f9f8 = L.marker(
+                [-33.41759880292702, -70.60050151989549],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_46f2fd5cf75f9163b1116255fd14d626 = L.divIcon({
+  "html": "\u003cdiv style=\u0027width:24px;height:24px;background-color:#c0392b;border:3px solid black;border-radius:50%;box-shadow:0 2px 5px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003eX\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_88b8382be972c705a927d5fee523eacc = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_3b22e13d9ef623537ffcb6204c0bd0df = $(`<div id="html_3b22e13d9ef623537ffcb6204c0bd0df" style="width: 100.0%; height: 100.0%;"><div style='font-family:Arial;max-width:260px;'><strong>Punto original inválido</strong><br>Motivo snap: nearest_edge_endpoint<br>Desplazamiento: 46.1 m</div></div>`)[0];
+                popup_88b8382be972c705a927d5fee523eacc.setContent(html_3b22e13d9ef623537ffcb6204c0bd0df);
+            
+        
+
+        marker_14d78f524db0c71d577bbb635859f9f8.bindPopup(popup_88b8382be972c705a927d5fee523eacc)
+        ;
+
+        
+    
+    
+            marker_14d78f524db0c71d577bbb635859f9f8.bindTooltip(
+                `<div>
+                     Ubicación original (bloqueada / sin salida)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_14d78f524db0c71d577bbb635859f9f8.setIcon(div_icon_46f2fd5cf75f9163b1116255fd14d626);
+            
+    
+            var poly_line_f91ca9d13774b9c9046a73691c15baa1 = L.polyline(
+                [[-33.41759880292702, -70.60050151989549], [-33.4176377, -70.6000074]],
+                {"bubblingMouseEvents": true, "color": "#c0392b", "dashArray": "5,5", "dashOffset": null, "fill": false, "fillColor": "#c0392b", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var circle_marker_3bfbe18594a83a6f64064c3c3859712c = L.circleMarker(
+                [-33.4176377, -70.6000074],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            circle_marker_3bfbe18594a83a6f64064c3c3859712c.bindTooltip(
+                `<div>
+                     Ubicación final usada para ruteo
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_2be266368097609c3a44def92bf8266a = L.marker(
+                [-33.4691904, -70.5774154],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_25f7043dfd5255c3e678ceb1e5572c60 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a02ae6a480f99ef9cb648adbade29209 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_34965cd0564c8862ad2b92c687e3c36d = $(`<div id="html_34965cd0564c8862ad2b92c687e3c36d" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación GRECIA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_a02ae6a480f99ef9cb648adbade29209.setContent(html_34965cd0564c8862ad2b92c687e3c36d);
+            
+        
+
+        marker_2be266368097609c3a44def92bf8266a.bindPopup(popup_a02ae6a480f99ef9cb648adbade29209)
+        ;
+
+        
+    
+    
+            marker_2be266368097609c3a44def92bf8266a.bindTooltip(
+                `<div>
+                     Estación GRECIA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2be266368097609c3a44def92bf8266a.setIcon(div_icon_25f7043dfd5255c3e678ceb1e5572c60);
+            
+    
+            var marker_3ac1da8b09278fb53ca73e7212ba7fba = L.marker(
+                [-33.4320529, -70.5846445],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_ce1ae33fd5377fe5921600c5c312dff9 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_26454f63844019f0c5d44111704f719a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5cd92d5025714ef6615d1b84a5ec8688 = $(`<div id="html_5cd92d5025714ef6615d1b84a5ec8688" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación FRANCISCO BILBAO L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_26454f63844019f0c5d44111704f719a.setContent(html_5cd92d5025714ef6615d1b84a5ec8688);
+            
+        
+
+        marker_3ac1da8b09278fb53ca73e7212ba7fba.bindPopup(popup_26454f63844019f0c5d44111704f719a)
+        ;
+
+        
+    
+    
+            marker_3ac1da8b09278fb53ca73e7212ba7fba.bindTooltip(
+                `<div>
+                     Estación FRANCISCO BILBAO L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ac1da8b09278fb53ca73e7212ba7fba.setIcon(div_icon_ce1ae33fd5377fe5921600c5c312dff9);
+            
+    
+            var marker_81a085cd16a26ebca8562c56add33afd = L.marker(
+                [-33.6092523, -70.5759781],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_9dfec1af0ee8f41c7eedb62147ee212c = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_9b76aae12837c09deb552e999c4bacee = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1db6c0aa32fa3ec09bb9b09d4483d57d = $(`<div id="html_1db6c0aa32fa3ec09bb9b09d4483d57d" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PLAZA PUENTE ALTO L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_9b76aae12837c09deb552e999c4bacee.setContent(html_1db6c0aa32fa3ec09bb9b09d4483d57d);
+            
+        
+
+        marker_81a085cd16a26ebca8562c56add33afd.bindPopup(popup_9b76aae12837c09deb552e999c4bacee)
+        ;
+
+        
+    
+    
+            marker_81a085cd16a26ebca8562c56add33afd.bindTooltip(
+                `<div>
+                     Estación PLAZA PUENTE ALTO L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_81a085cd16a26ebca8562c56add33afd.setIcon(div_icon_9dfec1af0ee8f41c7eedb62147ee212c);
+            
+    
+            var marker_3f19b581878d8f160b644fc98570e8d7 = L.marker(
+                [-33.4507192, -70.678994],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_0bfb2c59c9de55efcef825226b224229 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_b0809f956bfc3e3519e510115512a734 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c6f06476d5735dd460da927efa728815 = $(`<div id="html_c6f06476d5735dd460da927efa728815" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación ESTACION CENTRAL L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_b0809f956bfc3e3519e510115512a734.setContent(html_c6f06476d5735dd460da927efa728815);
+            
+        
+
+        marker_3f19b581878d8f160b644fc98570e8d7.bindPopup(popup_b0809f956bfc3e3519e510115512a734)
+        ;
+
+        
+    
+    
+            marker_3f19b581878d8f160b644fc98570e8d7.bindTooltip(
+                `<div>
+                     Estación ESTACION CENTRAL L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3f19b581878d8f160b644fc98570e8d7.setIcon(div_icon_0bfb2c59c9de55efcef825226b224229);
+            
+    
+            var marker_2fed6484ffadf4161b50ba047ef8462f = L.marker(
+                [-33.5077767, -70.5901556],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_1f6664a253c8d573d5565b6ddad194cd = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_db2819ac437a2de30cbb7a8508c73206 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_855026cbee52ec5b2bf87f6000bd57ae = $(`<div id="html_855026cbee52ec5b2bf87f6000bd57ae" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación MACUL L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_db2819ac437a2de30cbb7a8508c73206.setContent(html_855026cbee52ec5b2bf87f6000bd57ae);
+            
+        
+
+        marker_2fed6484ffadf4161b50ba047ef8462f.bindPopup(popup_db2819ac437a2de30cbb7a8508c73206)
+        ;
+
+        
+    
+    
+            marker_2fed6484ffadf4161b50ba047ef8462f.bindTooltip(
+                `<div>
+                     Estación MACUL L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2fed6484ffadf4161b50ba047ef8462f.setIcon(div_icon_1f6664a253c8d573d5565b6ddad194cd);
+            
+    
+            var marker_1da898dd5cde923695c3feff953912c1 = L.marker(
+                [-33.4263027, -70.591133],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_a6f18db98baa9a35f79b107aa40c80e1 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5bfa1b2dc954666d327acd208216efd6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_2d1f5008dd6361b8623926794c75b6d1 = $(`<div id="html_2d1f5008dd6361b8623926794c75b6d1" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación CRISTOBAL COLON L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_5bfa1b2dc954666d327acd208216efd6.setContent(html_2d1f5008dd6361b8623926794c75b6d1);
+            
+        
+
+        marker_1da898dd5cde923695c3feff953912c1.bindPopup(popup_5bfa1b2dc954666d327acd208216efd6)
+        ;
+
+        
+    
+    
+            marker_1da898dd5cde923695c3feff953912c1.bindTooltip(
+                `<div>
+                     Estación CRISTOBAL COLON L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1da898dd5cde923695c3feff953912c1.setIcon(div_icon_a6f18db98baa9a35f79b107aa40c80e1);
+            
+    
+            var marker_f21337dc2daecb8657d96dbe1c77205e = L.marker(
+                [-33.5469444, -70.5879486],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_035d1982c404f86a8297ea17c6150213 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5e2cd027497b661b94e28602ca0e6c82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b917e13f6fde12a49c55877462d5a333 = $(`<div id="html_b917e13f6fde12a49c55877462d5a333" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación TRINIDAD L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_5e2cd027497b661b94e28602ca0e6c82.setContent(html_b917e13f6fde12a49c55877462d5a333);
+            
+        
+
+        marker_f21337dc2daecb8657d96dbe1c77205e.bindPopup(popup_5e2cd027497b661b94e28602ca0e6c82)
+        ;
+
+        
+    
+    
+            marker_f21337dc2daecb8657d96dbe1c77205e.bindTooltip(
+                `<div>
+                     Estación TRINIDAD L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f21337dc2daecb8657d96dbe1c77205e.setIcon(div_icon_035d1982c404f86a8297ea17c6150213);
+            
+    
+            var marker_b10f49928309f2ad148ac16b9715e2f9 = L.marker(
+                [-33.5371526, -70.6641655],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_0a47d6c4e791f120806d8320999f532b = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_93cdc61e944d6620c5b12737b9d65eb8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bc6cc692ee5037cb72ce893411160bf6 = $(`<div id="html_bc6cc692ee5037cb72ce893411160bf6" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LA CISTERNA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_93cdc61e944d6620c5b12737b9d65eb8.setContent(html_bc6cc692ee5037cb72ce893411160bf6);
+            
+        
+
+        marker_b10f49928309f2ad148ac16b9715e2f9.bindPopup(popup_93cdc61e944d6620c5b12737b9d65eb8)
+        ;
+
+        
+    
+    
+            marker_b10f49928309f2ad148ac16b9715e2f9.bindTooltip(
+                `<div>
+                     Estación LA CISTERNA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_b10f49928309f2ad148ac16b9715e2f9.setIcon(div_icon_0a47d6c4e791f120806d8320999f532b);
+            
+    
+            var marker_ba4f521e314650e3e8c60ca19e3a220a = L.marker(
+                [-33.457215, -70.7058241],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_58301822e811953b062af496996f6e25 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_02a6cce73b793967d91bbe8f7f834f29 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d763b7c271c9387eb7c3f6dfe6703ef9 = $(`<div id="html_d763b7c271c9387eb7c3f6dfe6703ef9" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LAS REJAS L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_02a6cce73b793967d91bbe8f7f834f29.setContent(html_d763b7c271c9387eb7c3f6dfe6703ef9);
+            
+        
+
+        marker_ba4f521e314650e3e8c60ca19e3a220a.bindPopup(popup_02a6cce73b793967d91bbe8f7f834f29)
+        ;
+
+        
+    
+    
+            marker_ba4f521e314650e3e8c60ca19e3a220a.bindTooltip(
+                `<div>
+                     Estación LAS REJAS L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ba4f521e314650e3e8c60ca19e3a220a.setIcon(div_icon_58301822e811953b062af496996f6e25);
+            
+    
+            var marker_38b11ed3ae61530de8aded8b39292dae = L.marker(
+                [-33.5893996, -70.5801201],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_5af35f06a16b299256bfb5e42c5b0206 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_25f997b1714d195ad18ee808c84b4bf5 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5a96095d64ec69de56cd727c5492e44a = $(`<div id="html_5a96095d64ec69de56cd727c5492e44a" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PROTECTORA DE LA INFANCIA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_25f997b1714d195ad18ee808c84b4bf5.setContent(html_5a96095d64ec69de56cd727c5492e44a);
+            
+        
+
+        marker_38b11ed3ae61530de8aded8b39292dae.bindPopup(popup_25f997b1714d195ad18ee808c84b4bf5)
+        ;
+
+        
+    
+    
+            marker_38b11ed3ae61530de8aded8b39292dae.bindTooltip(
+                `<div>
+                     Estación PROTECTORA DE LA INFANCIA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_38b11ed3ae61530de8aded8b39292dae.setIcon(div_icon_5af35f06a16b299256bfb5e42c5b0206);
+            
+    
+            var marker_04e8389fdb80cbf4ce47a1436f807c91 = L.marker(
+                [-33.5357193, -70.5930041],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_7ce073596d350c8241f78244f4e9f3d7 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_d359f8d0614d4b6b373f50179e2487c8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c3bd36eb709df879b2364ec90813dc09 = $(`<div id="html_c3bd36eb709df879b2364ec90813dc09" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación ROJAS MAGALLANES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_d359f8d0614d4b6b373f50179e2487c8.setContent(html_c3bd36eb709df879b2364ec90813dc09);
+            
+        
+
+        marker_04e8389fdb80cbf4ce47a1436f807c91.bindPopup(popup_d359f8d0614d4b6b373f50179e2487c8)
+        ;
+
+        
+    
+    
+            marker_04e8389fdb80cbf4ce47a1436f807c91.bindTooltip(
+                `<div>
+                     Estación ROJAS MAGALLANES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_04e8389fdb80cbf4ce47a1436f807c91.setIcon(div_icon_7ce073596d350c8241f78244f4e9f3d7);
+            
+    
+            var marker_485e3aeb7fc703b13a988f895b475b92 = L.marker(
+                [-33.6019474, -70.5775985],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_d9c042bec88cf01d20b65b61c52288b7 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a74661064060e71706fba07e094bbab4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9da86ccdd37dddc7204d673149d3e2fe = $(`<div id="html_9da86ccdd37dddc7204d673149d3e2fe" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LAS MERCEDES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_a74661064060e71706fba07e094bbab4.setContent(html_9da86ccdd37dddc7204d673149d3e2fe);
+            
+        
+
+        marker_485e3aeb7fc703b13a988f895b475b92.bindPopup(popup_a74661064060e71706fba07e094bbab4)
+        ;
+
+        
+    
+    
+            marker_485e3aeb7fc703b13a988f895b475b92.bindTooltip(
+                `<div>
+                     Estación LAS MERCEDES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_485e3aeb7fc703b13a988f895b475b92.setIcon(div_icon_d9c042bec88cf01d20b65b61c52288b7);
+            
+    
+            var marker_41a6fba219385dc265d7f394e335d1a8 = L.marker(
+                [-33.4375028, -70.6526506],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_70ab01042a7ffc7027f315d13dd6d94f = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_b3691ebc92bfa905981eaadcecbb772a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6cf345f516cec9992a939fdfa804ad38 = $(`<div id="html_6cf345f516cec9992a939fdfa804ad38" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PLAZA DE ARMAS L3</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_b3691ebc92bfa905981eaadcecbb772a.setContent(html_6cf345f516cec9992a939fdfa804ad38);
+            
+        
+
+        marker_41a6fba219385dc265d7f394e335d1a8.bindPopup(popup_b3691ebc92bfa905981eaadcecbb772a)
+        ;
+
+        
+    
+    
+            marker_41a6fba219385dc265d7f394e335d1a8.bindTooltip(
+                `<div>
+                     Estación PLAZA DE ARMAS L3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_41a6fba219385dc265d7f394e335d1a8.setIcon(div_icon_70ab01042a7ffc7027f315d13dd6d94f);
+            
+    
+            var marker_fe66e0a0132f93dea9f91c879926a671 = L.marker(
+                [-33.569147, -70.583602],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_6eb31bd7bf8a239aff364ae77871758d = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_8c6cecb68586506d95cd246cba811136 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f6ae3fa25f16e7a62e6d44c258ce079b = $(`<div id="html_f6ae3fa25f16e7a62e6d44c258ce079b" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación ELISA CORREA L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_8c6cecb68586506d95cd246cba811136.setContent(html_f6ae3fa25f16e7a62e6d44c258ce079b);
+            
+        
+
+        marker_fe66e0a0132f93dea9f91c879926a671.bindPopup(popup_8c6cecb68586506d95cd246cba811136)
+        ;
+
+        
+    
+    
+            marker_fe66e0a0132f93dea9f91c879926a671.bindTooltip(
+                `<div>
+                     Estación ELISA CORREA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fe66e0a0132f93dea9f91c879926a671.setIcon(div_icon_6eb31bd7bf8a239aff364ae77871758d);
+            
+    
+            var marker_f7f615545f8b6ffe2267e2e86e653644 = L.marker(
+                [-33.4391721, -70.5732468],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_e4f4d16e7608f8ac27dba5651798916c = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_45539fa1e0f4964946ec1e27fd580d9f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_50f90f5f577a4ca1b1bad45c2abe0737 = $(`<div id="html_50f90f5f577a4ca1b1bad45c2abe0737" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PRÍNCIPE DE GALES L4</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_45539fa1e0f4964946ec1e27fd580d9f.setContent(html_50f90f5f577a4ca1b1bad45c2abe0737);
+            
+        
+
+        marker_f7f615545f8b6ffe2267e2e86e653644.bindPopup(popup_45539fa1e0f4964946ec1e27fd580d9f)
+        ;
+
+        
+    
+    
+            marker_f7f615545f8b6ffe2267e2e86e653644.bindTooltip(
+                `<div>
+                     Estación PRÍNCIPE DE GALES L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f7f615545f8b6ffe2267e2e86e653644.setIcon(div_icon_e4f4d16e7608f8ac27dba5651798916c);
+            
+    
+            var marker_d9a77d50e4d113c523a7b29e0ec06ecb = L.marker(
+                [-33.4767142, -70.6483072],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_e7ed25314ddf8128b3817ac1263e004e = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ba9e729f434282782194e6b8b3e48b67 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3476cc3f1cf0a540d368064da51a146c = $(`<div id="html_3476cc3f1cf0a540d368064da51a146c" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación FRANKLIN L6</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_ba9e729f434282782194e6b8b3e48b67.setContent(html_3476cc3f1cf0a540d368064da51a146c);
+            
+        
+
+        marker_d9a77d50e4d113c523a7b29e0ec06ecb.bindPopup(popup_ba9e729f434282782194e6b8b3e48b67)
+        ;
+
+        
+    
+    
+            marker_d9a77d50e4d113c523a7b29e0ec06ecb.bindTooltip(
+                `<div>
+                     Estación FRANKLIN L6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d9a77d50e4d113c523a7b29e0ec06ecb.setIcon(div_icon_e7ed25314ddf8128b3817ac1263e004e);
+            
+    
+            var marker_fb2e2473c7c482feb553063811b5e6f7 = L.marker(
+                [-33.4540649, -70.6922467],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_b3e08d0c105f503bf85a9399f98acf30 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5c89de2133a4d6cf1ff3b5bfa3853352 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ee3f6110d41555c7f8582ef2564ecc25 = $(`<div id="html_ee3f6110d41555c7f8582ef2564ecc25" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación SAN ALBERTO HURTADO L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_5c89de2133a4d6cf1ff3b5bfa3853352.setContent(html_ee3f6110d41555c7f8582ef2564ecc25);
+            
+        
+
+        marker_fb2e2473c7c482feb553063811b5e6f7.bindPopup(popup_5c89de2133a4d6cf1ff3b5bfa3853352)
+        ;
+
+        
+    
+    
+            marker_fb2e2473c7c482feb553063811b5e6f7.bindTooltip(
+                `<div>
+                     Estación SAN ALBERTO HURTADO L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fb2e2473c7c482feb553063811b5e6f7.setIcon(div_icon_b3e08d0c105f503bf85a9399f98acf30);
+            
+    
+            var marker_a6990ef5cf25adabb923ac3ce913df2e = L.marker(
+                [-33.4446487, -70.6502644],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_9e4793a6c0257720893575126eccc82f = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_b2c6489cfbb495e33989617583c293dc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_963e8f2c7ed4e5d552d2393103678e07 = $(`<div id="html_963e8f2c7ed4e5d552d2393103678e07" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación UNIVERSIDAD DE CHILE L3</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_b2c6489cfbb495e33989617583c293dc.setContent(html_963e8f2c7ed4e5d552d2393103678e07);
+            
+        
+
+        marker_a6990ef5cf25adabb923ac3ce913df2e.bindPopup(popup_b2c6489cfbb495e33989617583c293dc)
+        ;
+
+        
+    
+    
+            marker_a6990ef5cf25adabb923ac3ce913df2e.bindTooltip(
+                `<div>
+                     Estación UNIVERSIDAD DE CHILE L3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a6990ef5cf25adabb923ac3ce913df2e.setIcon(div_icon_9e4793a6c0257720893575126eccc82f);
+            
+    
+            var marker_c8d80ad2a09f8f6fbdc2930ccba94597 = L.marker(
+                [-33.3657045, -70.7292477],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_9c9836cb2564e9f30d1158c0877a9a08 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_bc8da713ae59943d8e46f3e31bd89b51 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_01afef04dc39145a5165f0a59fa9a778 = $(`<div id="html_01afef04dc39145a5165f0a59fa9a778" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación PLAZA QUILICURA L3</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_bc8da713ae59943d8e46f3e31bd89b51.setContent(html_01afef04dc39145a5165f0a59fa9a778);
+            
+        
+
+        marker_c8d80ad2a09f8f6fbdc2930ccba94597.bindPopup(popup_bc8da713ae59943d8e46f3e31bd89b51)
+        ;
+
+        
+    
+    
+            marker_c8d80ad2a09f8f6fbdc2930ccba94597.bindTooltip(
+                `<div>
+                     Estación PLAZA QUILICURA L3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c8d80ad2a09f8f6fbdc2930ccba94597.setIcon(div_icon_9c9836cb2564e9f30d1158c0877a9a08);
+            
+    
+            var marker_0c7c00e34e808af7a5084eb8c595de3f = L.marker(
+                [-33.4460416, -70.661041],
+                {
+}
+            ).addTo(feature_group_a3f8c5d524b2bb17331acf7f27149ea5);
+        
+    
+            var div_icon_1f163c812a65129db45ee70de658d0c0 = L.divIcon({
+  "html": "\u003cdiv style=\"background-color:#e74c3c;width:25px;height:25px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:12px;\"\u003eM\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_35ea2a777bc14737ed47a7aeb4284b71 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bcf0dfdce1b4839f2dec5fe01b1d3fc3 = $(`<div id="html_bcf0dfdce1b4839f2dec5fe01b1d3fc3" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h3 style='color:#e74c3c;margin:0'>Estación LOS HEROES L1</h3><p><strong>Línea:</strong> </p></div></div>`)[0];
+                popup_35ea2a777bc14737ed47a7aeb4284b71.setContent(html_bcf0dfdce1b4839f2dec5fe01b1d3fc3);
+            
+        
+
+        marker_0c7c00e34e808af7a5084eb8c595de3f.bindPopup(popup_35ea2a777bc14737ed47a7aeb4284b71)
+        ;
+
+        
+    
+    
+            marker_0c7c00e34e808af7a5084eb8c595de3f.bindTooltip(
+                `<div>
+                     Estación LOS HEROES L1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c7c00e34e808af7a5084eb8c595de3f.setIcon(div_icon_1f163c812a65129db45ee70de658d0c0);
+            
+    
+            feature_group_a3f8c5d524b2bb17331acf7f27149ea5.addTo(map_c4f10200e5f3ca6f46f01edb95a1f4bc);
+        
+    
+            var feature_group_8c6ec8790f65bce69cfb669096352e38 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_774fa1354c2d345c3deb13c9c0eba98f = L.marker(
+                [-33.4828839, -70.5249683],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_2c3380e95f64ec0c1ad35237c38db040 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#8c564b;width:30px;height:30px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003e1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_4b3f938bbce227897bb7b94934a9ad9c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_05ac65c13f34ba54b530b5ec3d56fcb9 = $(`<div id="html_05ac65c13f34ba54b530b5ec3d56fcb9" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial; max-width: 300px;'><h4 style='color:#8c564b;margin:0'>🚙 Parada 1</h4><p><strong>SANHUEZA AGUAYO SERGIO ALEJANDRO</strong></p><p>LA CANDELARIA 2199 PEÑALOLEN</p><p><strong>Metro objetivo:</strong> VICUÑA MACKENNA L4</p><p><strong>t(modelo ×1.40):</strong> 0.0 min</p></div></div>`)[0];
+                popup_4b3f938bbce227897bb7b94934a9ad9c.setContent(html_05ac65c13f34ba54b530b5ec3d56fcb9);
+            
+        
+
+        marker_774fa1354c2d345c3deb13c9c0eba98f.bindPopup(popup_4b3f938bbce227897bb7b94934a9ad9c)
+        ;
+
+        
+    
+    
+            marker_774fa1354c2d345c3deb13c9c0eba98f.bindTooltip(
+                `<div>
+                     🚙 Parada 1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_774fa1354c2d345c3deb13c9c0eba98f.setIcon(div_icon_2c3380e95f64ec0c1ad35237c38db040);
+            
+    
+            var marker_e03572ebb649b06b05b24a1ba6fd9e86 = L.marker(
+                [-33.4739563, -70.5300805],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_4b88872ac6c8c12b37f311a7ad2a5ac1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#8c564b;width:30px;height:30px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003e2\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_fba1df50988a7dfdd801d55081008a68 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_dada03ddf57eff1babfa0ad8d433d70a = $(`<div id="html_dada03ddf57eff1babfa0ad8d433d70a" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial; max-width: 300px;'><h4 style='color:#8c564b;margin:0'>🚙 Parada 2</h4><p><strong>PARRA SANCHEZ YASNA CECILIA</strong></p><p>Los Picachos 1458 PEÑALOLEN</p><p><strong>Metro objetivo:</strong> VICUÑA MACKENNA L4</p><p><strong>t(modelo ×1.40):</strong> 2.4 min</p></div></div>`)[0];
+                popup_fba1df50988a7dfdd801d55081008a68.setContent(html_dada03ddf57eff1babfa0ad8d433d70a);
+            
+        
+
+        marker_e03572ebb649b06b05b24a1ba6fd9e86.bindPopup(popup_fba1df50988a7dfdd801d55081008a68)
+        ;
+
+        
+    
+    
+            marker_e03572ebb649b06b05b24a1ba6fd9e86.bindTooltip(
+                `<div>
+                     🚙 Parada 2
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e03572ebb649b06b05b24a1ba6fd9e86.setIcon(div_icon_4b88872ac6c8c12b37f311a7ad2a5ac1);
+            
+    
+            var marker_5a57c6251c5cb6b49b7975f4c07d71ad = L.marker(
+                [-33.5058415, -70.5769344],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_40781afb0e9bbc1a4030e59473f6266c = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#8c564b;width:30px;height:30px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003e3\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c6ed6786f9e6fa70b6894ab82368ffb7 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_a688cf39180c056a0b1f3fc51ea5261d = $(`<div id="html_a688cf39180c056a0b1f3fc51ea5261d" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial; max-width: 300px;'><h4 style='color:#8c564b;margin:0'>🚙 Parada 3</h4><p><strong>ESCALET MALDONADO CHAVEZ</strong></p><p>LOS MARES N-5816 PEÑALOLEN</p><p><strong>Metro objetivo:</strong> PLAZA PUENTE ALTO L4</p><p><strong>t(modelo ×1.40):</strong> 15.5 min</p></div></div>`)[0];
+                popup_c6ed6786f9e6fa70b6894ab82368ffb7.setContent(html_a688cf39180c056a0b1f3fc51ea5261d);
+            
+        
+
+        marker_5a57c6251c5cb6b49b7975f4c07d71ad.bindPopup(popup_c6ed6786f9e6fa70b6894ab82368ffb7)
+        ;
+
+        
+    
+    
+            marker_5a57c6251c5cb6b49b7975f4c07d71ad.bindTooltip(
+                `<div>
+                     🚙 Parada 3
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5a57c6251c5cb6b49b7975f4c07d71ad.setIcon(div_icon_40781afb0e9bbc1a4030e59473f6266c);
+            
+    
+            var marker_e1cb16291c5622ec31f1f1567daab8a5 = L.marker(
+                [-33.5456366, -70.6514105],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_7ffc4e642a7d854b82ba858018d34c80 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#8c564b;width:30px;height:30px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003e4\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_001961767736c1995c14fde504932231 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7d8ebf7173e14b84bb4b0e9183855496 = $(`<div id="html_7d8ebf7173e14b84bb4b0e9183855496" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial; max-width: 300px;'><h4 style='color:#8c564b;margin:0'>🚙 Parada 4</h4><p><strong>IGOR GALLEGOS INGRID MARGOTH</strong></p><p>EMILIANO FIGUEROA N-9424 SAM RAMON</p><p><strong>Metro objetivo:</strong> PLAZA PUENTE ALTO L4</p><p><strong>t(modelo ×1.40):</strong> 32.6 min</p></div></div>`)[0];
+                popup_001961767736c1995c14fde504932231.setContent(html_7d8ebf7173e14b84bb4b0e9183855496);
+            
+        
+
+        marker_e1cb16291c5622ec31f1f1567daab8a5.bindPopup(popup_001961767736c1995c14fde504932231)
+        ;
+
+        
+    
+    
+            marker_e1cb16291c5622ec31f1f1567daab8a5.bindTooltip(
+                `<div>
+                     🚙 Parada 4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e1cb16291c5622ec31f1f1567daab8a5.setIcon(div_icon_7ffc4e642a7d854b82ba858018d34c80);
+            
+    
+            var poly_line_8c1b293fa831d16b8d79c6d52529888b = L.polyline(
+                [[-33.4828839, -70.5249683], [-33.4827678, -70.524302], [-33.4827366, -70.5241771], [-33.4827016, -70.5240907], [-33.4826597, -70.5240104], [-33.4826172, -70.5239348], [-33.4815006, -70.523703], [-33.4814614, -70.5236683], [-33.4814307, -70.5236135], [-33.481412, -70.5235568], [-33.4813632, -70.5234006], [-33.4813118, -70.5234263], [-33.4801643, -70.5239808], [-33.4800983, -70.5240123], [-33.4799943, -70.5240572], [-33.4799076, -70.5240914], [-33.4798153, -70.5241323], [-33.4795933, -70.5242349], [-33.4794673, -70.5242988], [-33.4794451, -70.52431], [-33.4780417, -70.5249892], [-33.4776346, -70.5251853], [-33.4773841, -70.525308], [-33.4771768, -70.5254099], [-33.4761336, -70.5259236], [-33.476083, -70.5259481], [-33.4754044, -70.5262769], [-33.4745974, -70.5266616], [-33.4745762, -70.5268255], [-33.4745633, -70.526926], [-33.4745492, -70.5270235], [-33.4743373, -70.5281434], [-33.4742451, -70.5286205], [-33.4742063, -70.5288209], [-33.4741143, -70.5292844], [-33.4739563, -70.5300805], [-33.4737992, -70.530872], [-33.4736412, -70.5316679], [-33.4736099, -70.5318253], [-33.4734576, -70.5326141], [-33.4733019, -70.5333771], [-33.4731587, -70.5340904], [-33.4730815, -70.5344742], [-33.4729872, -70.534945], [-33.4727278, -70.5362375], [-33.4726099, -70.5368246], [-33.4725337, -70.5372044], [-33.4725169, -70.5372908], [-33.4724583, -70.5375925], [-33.4724295, -70.5377439], [-33.47241, -70.5378766], [-33.4724049, -70.5379383], [-33.4723975, -70.5380198], [-33.4723905, -70.5380893], [-33.4723778, -70.5381515], [-33.4722585, -70.5387357], [-33.4721607, -70.5392147], [-33.4720841, -70.5395899], [-33.4719989, -70.5400066], [-33.4719242, -70.5403673], [-33.4718067, -70.540945], [-33.4716751, -70.5415924], [-33.4727915, -70.5419362], [-33.4730725, -70.5420227], [-33.4737196, -70.5422223], [-33.4747826, -70.5425342], [-33.4756871, -70.5427915], [-33.4757211, -70.5428012], [-33.4757784, -70.5428295], [-33.4758087, -70.5428578], [-33.4758889, -70.5429328], [-33.4759463, -70.5429864], [-33.4760321, -70.5430667], [-33.476096, -70.5431156], [-33.4761328, -70.5431401], [-33.4765651, -70.5434282], [-33.4766246, -70.5434679], [-33.4770135, -70.543727], [-33.4773643, -70.5439497], [-33.4774864, -70.5440598], [-33.4775783, -70.5441233], [-33.4777174, -70.5442113], [-33.4778041, -70.5442677], [-33.4781549, -70.5445011], [-33.478195, -70.5445305], [-33.4786776, -70.5448385], [-33.4787758, -70.5448976], [-33.4788231, -70.5449262], [-33.4788807, -70.5449609], [-33.4789512, -70.5450006], [-33.479006, -70.5450274], [-33.4790603, -70.5450509], [-33.4791587, -70.5450898], [-33.4792616, -70.5451293], [-33.4801664, -70.5453749], [-33.4804889, -70.5454652], [-33.4805636, -70.5454861], [-33.4810027, -70.5455968], [-33.4812213, -70.5456589], [-33.4816486, -70.5457813], [-33.4821081, -70.5458987], [-33.482312, -70.5459581], [-33.4824865, -70.5460185], [-33.4825796, -70.5460552], [-33.4826763, -70.5461117], [-33.4827085, -70.5461305], [-33.4828383, -70.546225], [-33.483428, -70.5466956], [-33.4835044, -70.5467575], [-33.483664, -70.5468996], [-33.4837882, -70.5469983], [-33.483791, -70.5470006], [-33.4837974, -70.5470057], [-33.4838041, -70.547011], [-33.4839509, -70.5471277], [-33.4840973, -70.5472452], [-33.4841779, -70.5473104], [-33.4846275, -70.5476739], [-33.4846328, -70.5476781], [-33.4848717, -70.5478754], [-33.4849698, -70.5479545], [-33.4853442, -70.5482563], [-33.4855486, -70.5484031], [-33.4858439, -70.5485602], [-33.486002, -70.5486475], [-33.4861161, -70.5487087], [-33.486229, -70.5487525], [-33.4869024, -70.5489193], [-33.4871201, -70.5489729], [-33.4872349, -70.5489968], [-33.4874495, -70.5490299], [-33.4882121, -70.5491996], [-33.4883033, -70.5492492], [-33.4883843, -70.5493169], [-33.4885511, -70.5494877], [-33.4886471, -70.54958], [-33.4886987, -70.5496254], [-33.4887516, -70.5496587], [-33.4888234, -70.5496944], [-33.4889014, -70.549723], [-33.4892573, -70.5498354], [-33.4895313, -70.5499051], [-33.489613, -70.5499269], [-33.4900863, -70.5500386], [-33.4918682, -70.5504694], [-33.4931723, -70.5507791], [-33.4935056, -70.5509072], [-33.4935774, -70.5509264], [-33.4936487, -70.5509416], [-33.4941523, -70.5510579], [-33.4942146, -70.5510728], [-33.4943334, -70.5511012], [-33.4946914, -70.5511641], [-33.4948691, -70.551192], [-33.4960019, -70.551469], [-33.4968475, -70.5516742], [-33.4969334, -70.551693], [-33.4971627, -70.5517445], [-33.498422, -70.5520275], [-33.4985939, -70.5520685], [-33.4987536, -70.552101], [-33.499331, -70.5522302], [-33.4996782, -70.5523079], [-33.4999583, -70.5523735], [-33.5000641, -70.5523983], [-33.5001724, -70.5524202], [-33.5002859, -70.552441], [-33.5004844, -70.5524739], [-33.5005235, -70.5524746], [-33.5005699, -70.5524712], [-33.500632, -70.5524605], [-33.5006739, -70.5524541], [-33.5007226, -70.5524491], [-33.5018437, -70.5526972], [-33.5019186, -70.5527119], [-33.5020282, -70.552724], [-33.50213, -70.5527347], [-33.5021926, -70.5527455], [-33.5024576, -70.5528004], [-33.5038454, -70.5531263], [-33.505184, -70.5534281], [-33.50662, -70.5537654], [-33.5072814, -70.5538981], [-33.5074341, -70.5539287], [-33.5074661, -70.5539352], [-33.5075256, -70.5539471], [-33.50751, -70.554049], [-33.5072086, -70.5560707], [-33.5071842, -70.5562314], [-33.5071052, -70.5567711], [-33.5070973, -70.5568251], [-33.5069011, -70.5582247], [-33.5068614, -70.5585082], [-33.506782, -70.5585981], [-33.5067255, -70.5590433], [-33.5067233, -70.5591184], [-33.5067253, -70.5591739], [-33.5067306, -70.559229], [-33.5065669, -70.5603652], [-33.5065593, -70.5604178], [-33.5065402, -70.5604873], [-33.5065321, -70.5605426], [-33.5065061, -70.5607492], [-33.506498, -70.5608061], [-33.5064715, -70.5610174], [-33.5066411, -70.5610089], [-33.506693, -70.5610058], [-33.5080188, -70.560927], [-33.508542, -70.5608974], [-33.5083961, -70.5620162], [-33.508383, -70.5621163], [-33.5081248, -70.5640962], [-33.507933, -70.5655434], [-33.507927, -70.5656136], [-33.5079174, -70.565687], [-33.5077169, -70.56722], [-33.507709, -70.5672855], [-33.5076995, -70.5673583], [-33.5074852, -70.5689899], [-33.507478, -70.5690569], [-33.5074669, -70.5691405], [-33.5072937, -70.5704455], [-33.5072864, -70.5705007], [-33.5070845, -70.5720226], [-33.5070717, -70.5721187], [-33.5069977, -70.572677], [-33.5069878, -70.5727515], [-33.5069167, -70.5732875], [-33.5068944, -70.5734561], [-33.5068325, -70.5739229], [-33.5066724, -70.5751303], [-33.5066509, -70.5751523], [-33.5066361, -70.5751761], [-33.5066243, -70.5752117], [-33.5066193, -70.5752499], [-33.5065609, -70.5758035], [-33.5065135, -70.576233], [-33.506434, -70.5769439], [-33.5064252, -70.5770228], [-33.5058415, -70.5769344], [-33.5064252, -70.5770228], [-33.5064179, -70.5770853], [-33.5063215, -70.5779135], [-33.5063141, -70.5779677], [-33.5063095, -70.5780166], [-33.5063013, -70.5780932], [-33.5062117, -70.5789127], [-33.5062049, -70.5789944], [-33.5060831, -70.5800423], [-33.5060745, -70.5801242], [-33.5059836, -70.5809851], [-33.5058818, -70.5818836], [-33.5058393, -70.5822927], [-33.5058231, -70.582463], [-33.5058072, -70.5826301], [-33.5057976, -70.5827314], [-33.5057785, -70.5829043], [-33.5056855, -70.5837469], [-33.5055869, -70.5845833], [-33.5055749, -70.5846955], [-33.5055088, -70.585361], [-33.5054599, -70.5858069], [-33.5054312, -70.5860684], [-33.5054239, -70.5861349], [-33.5053987, -70.5863348], [-33.5053914, -70.5864206], [-33.5053898, -70.5864843], [-33.5053887, -70.5865473], [-33.5053926, -70.5866117], [-33.505401, -70.5866835], [-33.5054166, -70.5867686], [-33.5054351, -70.586837], [-33.5054692, -70.5869329], [-33.5054966, -70.5869986], [-33.5055497, -70.5871059], [-33.5057979, -70.5875766], [-33.5058938, -70.5877658], [-33.5060674, -70.588109], [-33.506328, -70.5885999], [-33.5065042, -70.5889438], [-33.5066008, -70.5891323], [-33.5066759, -70.5892708], [-33.506726, -70.5893632], [-33.5070588, -70.5899966], [-33.5074765, -70.5900891], [-33.5075675, -70.5901093], [-33.5077767, -70.5901556], [-33.5078864, -70.5901828], [-33.5087596, -70.5903997], [-33.5089776, -70.5904513], [-33.5091264, -70.5904808], [-33.509222, -70.5904976], [-33.5094724, -70.5905318], [-33.5095876, -70.5905472], [-33.509691, -70.5905613], [-33.5099213, -70.5905916], [-33.5099722, -70.5905983], [-33.5100271, -70.5906055], [-33.510164, -70.5906169], [-33.5103167, -70.5906384], [-33.5104302, -70.5906531], [-33.5105117, -70.5906666], [-33.5106622, -70.5906907], [-33.5115679, -70.5908275], [-33.5118251, -70.5908664], [-33.5124021, -70.5909495], [-33.5125173, -70.590975], [-33.5126403, -70.5910032], [-33.5128309, -70.5910689], [-33.5129315, -70.5911084], [-33.5130266, -70.5911466], [-33.5131322, -70.5911949], [-33.5132397, -70.5912484], [-33.513267, -70.591262], [-33.5133928, -70.5913485], [-33.5135063, -70.591435], [-33.5135778, -70.591492], [-33.5136382, -70.5915423], [-33.513816, -70.5917059], [-33.5141705, -70.592039], [-33.5144092, -70.5922651], [-33.5145761, -70.5924305], [-33.514626, -70.592477], [-33.514649, -70.5924985], [-33.5148223, -70.5926889], [-33.5149017, -70.5927788], [-33.5150085, -70.5928887], [-33.5150686, -70.5929443], [-33.5153596, -70.5931925], [-33.5158835, -70.5936315], [-33.5162806, -70.5939629], [-33.5168031, -70.5943754], [-33.5171362, -70.5946322], [-33.5174502, -70.5948845], [-33.5174766, -70.5949034], [-33.5175522, -70.594956], [-33.5176635, -70.5950325], [-33.5177284, -70.5950778], [-33.5180358, -70.5952915], [-33.5181166, -70.5953516], [-33.5184282, -70.5955944], [-33.5185328, -70.5956708], [-33.5187394, -70.5958217], [-33.5192451, -70.5961767], [-33.5192688, -70.5961934], [-33.5193353, -70.5962401], [-33.5207745, -70.5972567], [-33.5209981, -70.5974123], [-33.5211893, -70.5975477], [-33.5213615, -70.5976745], [-33.5215286, -70.5978039], [-33.5216656, -70.5979145], [-33.521712, -70.5979541], [-33.5217344, -70.5979732], [-33.521763, -70.5979985], [-33.5218087, -70.5980366], [-33.5221511, -70.5983324], [-33.5221819, -70.5983593], [-33.5222472, -70.5984154], [-33.5223229, -70.5984885], [-33.5225163, -70.5986751], [-33.5226342, -70.5987888], [-33.5226709, -70.5988242], [-33.5227387, -70.5988897], [-33.5227943, -70.5989467], [-33.5228182, -70.5989741], [-33.5228837, -70.5990491], [-33.5229614, -70.599145], [-33.5230341, -70.5992422], [-33.5231107, -70.5993562], [-33.5233533, -70.5997029], [-33.5234458, -70.5998369], [-33.5235143, -70.5999362], [-33.523553, -70.5999917], [-33.5238351, -70.6003959], [-33.5239688, -70.6005934], [-33.5241135, -70.6008127], [-33.5241991, -70.6009387], [-33.5242913, -70.6010628], [-33.5243819, -70.6011815], [-33.5244624, -70.6012774], [-33.5245149, -70.6013357], [-33.5245803, -70.6014088], [-33.5246479, -70.6014758], [-33.5247407, -70.6015623], [-33.5248263, -70.6016435], [-33.5249157, -70.6017266], [-33.5250007, -70.6018017], [-33.5250856, -70.6018728], [-33.5251762, -70.6019399], [-33.5254434, -70.6021159], [-33.5255422, -70.6021839], [-33.5257227, -70.6023019], [-33.5260396, -70.6025092], [-33.5262942, -70.6026757], [-33.526894, -70.6030808], [-33.5272586, -70.603311], [-33.5276878, -70.6035827], [-33.5278442, -70.6036835], [-33.5280373, -70.6038076], [-33.5281713, -70.6038955], [-33.5308911, -70.6056832], [-33.5309629, -70.6057304], [-33.5310652, -70.6057974], [-33.5314919, -70.6060771], [-33.5319198, -70.6063604], [-33.5324098, -70.6066808], [-33.532778, -70.6069212], [-33.5334374, -70.6073447], [-33.5337417, -70.6075397], [-33.5337938, -70.6075731], [-33.5338334, -70.6075983], [-33.5338936, -70.6076367], [-33.5342608, -70.6078709], [-33.5342876, -70.6078877], [-33.5343485, -70.6079259], [-33.5347238, -70.6081732], [-33.5351555, -70.6084505], [-33.5356465, -70.6087634], [-33.5360257, -70.6090051], [-33.536118, -70.6090633], [-33.5363337, -70.6092026], [-33.5363674, -70.6092279], [-33.5363984, -70.6092578], [-33.5364262, -70.6092918], [-33.5364562, -70.6093397], [-33.5364799, -70.6093924], [-33.5364975, -70.6094479], [-33.5365089, -70.6095057], [-33.5365138, -70.6095649], [-33.5365123, -70.6096243], [-33.5365089, -70.6098287], [-33.5365074, -70.6099254], [-33.5365067, -70.6099765], [-33.5365055, -70.6100599], [-33.5365076, -70.6100834], [-33.5365139, -70.6101057], [-33.536524, -70.610126], [-33.5365376, -70.6101433], [-33.536554, -70.6101566], [-33.5365724, -70.6101655], [-33.5366859, -70.6101699], [-33.5373281, -70.610195], [-33.5374041, -70.610198], [-33.5374974, -70.6102037], [-33.5375863, -70.6102151], [-33.5376769, -70.6102304], [-33.5377589, -70.6102483], [-33.5378903, -70.6102755], [-33.5380094, -70.6103157], [-33.5381005, -70.6103506], [-33.5382407, -70.610409], [-33.538376, -70.6104848], [-33.538836, -70.6107851], [-33.5388785, -70.610817], [-33.5389232, -70.6108488], [-33.5390227, -70.6109245], [-33.5391462, -70.6110292], [-33.539287, -70.6111747], [-33.5394083, -70.6112981], [-33.5395419, -70.6114429], [-33.5396453, -70.6115643], [-33.5397498, -70.6117038], [-33.5398331, -70.6118191], [-33.539922, -70.6119599], [-33.5400349, -70.612153], [-33.5401316, -70.612326], [-33.5402115, -70.6124796], [-33.5402841, -70.6126667], [-33.5403568, -70.6128504], [-33.5404032, -70.6129939], [-33.5404814, -70.6132481], [-33.5405155, -70.6133842], [-33.5405518, -70.6135431], [-33.5405826, -70.613706], [-33.5406094, -70.613869], [-33.540639, -70.6140802], [-33.5407357, -70.6148741], [-33.5407687, -70.6151229], [-33.5407966, -70.6153053], [-33.540866, -70.6156835], [-33.5408905, -70.6158082], [-33.5409073, -70.6159175], [-33.5409202, -70.6160241], [-33.5409416, -70.6161815], [-33.5410783, -70.6173257], [-33.5411102, -70.6175543], [-33.5411398, -70.6177421], [-33.5411711, -70.6179084], [-33.5412091, -70.6180653], [-33.5412494, -70.6182631], [-33.5412739, -70.6183885], [-33.5413013, -70.6185367], [-33.5414595, -70.619621], [-33.5414724, -70.6197196], [-33.5414847, -70.6198195], [-33.5414874, -70.6199079], [-33.5414818, -70.6200052], [-33.5414645, -70.6201018], [-33.5414572, -70.6201494], [-33.5414522, -70.6201726], [-33.5414444, -70.6202037], [-33.5413449, -70.6205718], [-33.5413315, -70.6206342], [-33.5413204, -70.6206925], [-33.5413111, -70.6207773], [-33.5413058, -70.6208437], [-33.5413044, -70.620946], [-33.5413128, -70.6210563], [-33.5413298, -70.6211653], [-33.5413481, -70.6212451], [-33.5413711, -70.6213233], [-33.5413986, -70.6213993], [-33.5414329, -70.621485], [-33.5414701, -70.6215689], [-33.5416233, -70.621866], [-33.5416598, -70.6219348], [-33.5416937, -70.6220055], [-33.541739, -70.622114], [-33.5417781, -70.6222261], [-33.5418137, -70.6223489], [-33.5418429, -70.6224742], [-33.5418586, -70.6225831], [-33.5418782, -70.6227293], [-33.5419429, -70.6232339], [-33.5420061, -70.6237241], [-33.5421592, -70.6248962], [-33.5421682, -70.6249572], [-33.5421766, -70.6250209], [-33.5422039, -70.6252187], [-33.5423006, -70.6258953], [-33.5423817, -70.6265464], [-33.5424029, -70.6267], [-33.5425465, -70.6277233], [-33.5425896, -70.6281108], [-33.542679, -70.6287184], [-33.5426917, -70.6287617], [-33.5426972, -70.6288471], [-33.5427017, -70.6289284], [-33.5427091, -70.6290621], [-33.5427082, -70.6291757], [-33.5427059, -70.6293027], [-33.5426995, -70.6294295], [-33.5426896, -70.6295506], [-33.5426724, -70.6297014], [-33.5426427, -70.6299528], [-33.5425773, -70.6304745], [-33.5425108, -70.6309882], [-33.5424834, -70.6312343], [-33.5424644, -70.6314401], [-33.5424499, -70.63165], [-33.5424415, -70.6317982], [-33.5424264, -70.6321784], [-33.542288, -70.6330501], [-33.5421833, -70.6338139], [-33.5421672, -70.6339266], [-33.5421592, -70.6339775], [-33.5421478, -70.6340618], [-33.542139, -70.6341258], [-33.5421308, -70.6341948], [-33.5421226, -70.634262], [-33.5421123, -70.6343463], [-33.5420648, -70.6346333], [-33.5420055, -70.6350913], [-33.5419893, -70.6352207], [-33.541977, -70.6353635], [-33.5419597, -70.6355801], [-33.5419312, -70.6359851], [-33.5419111, -70.6362366], [-33.5418698, -70.6366667], [-33.5419171, -70.6366685], [-33.5422652, -70.636691], [-33.5423112, -70.6366959], [-33.5423646, -70.6367005], [-33.5425179, -70.6367143], [-33.542805, -70.6367255], [-33.5429503, -70.6367313], [-33.5432465, -70.6367463], [-33.543509, -70.6367596], [-33.543393, -70.6375671], [-33.5432393, -70.6386297], [-33.543109, -70.6395338], [-33.543026, -70.6401093], [-33.5429038, -70.6409514], [-33.5427484, -70.6420219], [-33.5426501, -70.6426866], [-33.5426366, -70.6427719], [-33.5426122, -70.6429466], [-33.5426021, -70.6430165], [-33.5424144, -70.6443111], [-33.5423872, -70.6444989], [-33.5423764, -70.644573], [-33.5423671, -70.6446375], [-33.5423562, -70.6447132], [-33.5422438, -70.6454952], [-33.5420992, -70.6465009], [-33.5420946, -70.6465332], [-33.5419546, -70.647507], [-33.5419448, -70.6475754], [-33.5419326, -70.6476601], [-33.5418147, -70.6484803], [-33.5417313, -70.6490605], [-33.5417826, -70.6490709], [-33.5424645, -70.6492082], [-33.5434597, -70.6494087], [-33.5434899, -70.6494147], [-33.5435499, -70.6494268], [-33.5436019, -70.6494373], [-33.543632, -70.6494433], [-33.5439202, -70.6495014], [-33.5439644, -70.6495103], [-33.5441649, -70.6495507], [-33.5445979, -70.6496379], [-33.5447888, -70.6496764], [-33.5451028, -70.6497396], [-33.5451435, -70.6497478], [-33.5452291, -70.649765], [-33.5452838, -70.6497762], [-33.5453119, -70.649782], [-33.545665, -70.6498543], [-33.5458611, -70.6498944], [-33.5457871, -70.6503942], [-33.5457153, -70.6508785], [-33.5456366, -70.6514105], [-33.5457153, -70.6508785], [-33.5457871, -70.6503942], [-33.5458611, -70.6498944], [-33.545665, -70.6498543], [-33.5453119, -70.649782], [-33.5452838, -70.6497762], [-33.5452291, -70.649765], [-33.5452463, -70.6496431], [-33.5453018, -70.6492512], [-33.5453696, -70.648773], [-33.5454067, -70.6485103], [-33.5454203, -70.6484147], [-33.5454386, -70.6482854], [-33.5454542, -70.6481755], [-33.5455079, -70.6477957], [-33.5455762, -70.6473136], [-33.5456284, -70.6469445], [-33.5456456, -70.6468227], [-33.5456777, -70.6465959], [-33.545714, -70.6463401], [-33.5457826, -70.6458555], [-33.5458308, -70.645515], [-33.5458449, -70.6454152], [-33.545854, -70.6453513], [-33.5458649, -70.645276], [-33.545877, -70.6451925], [-33.5458807, -70.6451666], [-33.5459008, -70.6450281], [-33.5459676, -70.6445665], [-33.5461104, -70.64358], [-33.5461239, -70.6434872], [-33.5460718, -70.6434765], [-33.5460675, -70.6434756], [-33.5458567, -70.6434324], [-33.5457185, -70.6434041], [-33.5456785, -70.6433959], [-33.5454928, -70.6433578], [-33.5444532, -70.6431445], [-33.5437051, -70.6429911], [-33.5433437, -70.642917], [-33.5429527, -70.6428368], [-33.5426796, -70.6427807], [-33.5426366, -70.6427719], [-33.5426501, -70.6426866], [-33.5427484, -70.6420219], [-33.5429038, -70.6409514], [-33.543026, -70.6401093], [-33.543109, -70.6395338], [-33.5432393, -70.6386297], [-33.543393, -70.6375671], [-33.543509, -70.6367596], [-33.5432465, -70.6367463], [-33.5429503, -70.6367313], [-33.542805, -70.6367255], [-33.5425179, -70.6367143], [-33.5423646, -70.6367005], [-33.5423112, -70.6366959], [-33.5423408, -70.6364843], [-33.5424373, -70.6358091], [-33.5424726, -70.6355663], [-33.5425169, -70.6352462], [-33.5426237, -70.6344771], [-33.5426483, -70.6342935], [-33.5426562, -70.634227], [-33.5426639, -70.6341538], [-33.5426727, -70.6340753], [-33.5426798, -70.6340109], [-33.5426891, -70.6339279], [-33.5426948, -70.633877], [-33.5427209, -70.6336315], [-33.5427718, -70.633208], [-33.5428707, -70.6324252], [-33.5430289, -70.6312685], [-33.5430741, -70.630954], [-33.5430924, -70.6307978], [-33.543112, -70.6306107], [-33.5431326, -70.6303599], [-33.5431472, -70.630134], [-33.5431533, -70.6299703], [-33.5431563, -70.629798], [-33.543155, -70.6296699], [-33.5431497, -70.6294043], [-33.5431435, -70.6291715], [-33.5431413, -70.6290645], [-33.5431318, -70.6289233], [-33.5431098, -70.6286968], [-33.5430891, -70.6284572], [-33.5430391, -70.6280789], [-33.5429951, -70.6277346], [-33.542864, -70.6268019], [-33.5427237, -70.6258336], [-33.542589, -70.6248721], [-33.5425331, -70.6245153], [-33.5424974, -70.6242471], [-33.5424773, -70.6240824], [-33.5424593, -70.6238195], [-33.5424487, -70.6236148], [-33.5424392, -70.6233808], [-33.5424348, -70.6232165], [-33.5424309, -70.6230804], [-33.5424169, -70.6228899], [-33.5424074, -70.6227934], [-33.5423979, -70.6227089], [-33.5422604, -70.6216668], [-33.5422224, -70.6213879], [-33.5421598, -70.6209044], [-33.5421254, -70.6205644], [-33.5421209, -70.6205209], [-33.5421101, -70.6203945], [-33.5420958, -70.6201789], [-33.5420852, -70.6200452], [-33.5420742, -70.6199338], [-33.5420067, -70.61946], [-33.5418876, -70.6185796], [-33.5418546, -70.6182866], [-33.5418233, -70.6180673], [-33.5418105, -70.6179868], [-33.5417999, -70.6179298], [-33.5417831, -70.6178588], [-33.5417491, -70.6177569], [-33.5417273, -70.6176838], [-33.5416396, -70.6174444], [-33.5416101, -70.6173578], [-33.5415842, -70.6172694], [-33.5415636, -70.6171861], [-33.5415462, -70.6171018], [-33.541534, -70.6170177], [-33.5414967, -70.6167761], [-33.5414355, -70.6163976], [-33.5414064, -70.6162266], [-33.5413825, -70.6160584], [-33.5413718, -70.6159832], [-33.5413623, -70.6159209], [-33.5413382, -70.6156781], [-33.5412946, -70.6153415], [-33.5412527, -70.6150069], [-33.5411717, -70.6144001], [-33.54108, -70.613586], [-33.5410644, -70.6134532], [-33.5410437, -70.613303], [-33.5410051, -70.6130871], [-33.5409615, -70.6128752], [-33.5408967, -70.6126365], [-33.5408291, -70.6124347], [-33.5407413, -70.6122167], [-33.5406625, -70.6120411], [-33.5405871, -70.6119029], [-33.5404853, -70.6117279], [-33.5404015, -70.6115904], [-33.5402819, -70.6114134], [-33.5401902, -70.6112967], [-33.5401221, -70.611219], [-33.5400632, -70.6111474], [-33.5400103, -70.6110989], [-33.5399706, -70.611058], [-33.5399113, -70.6110044], [-33.5398325, -70.6109454], [-33.539747, -70.6108642], [-33.53969, -70.6108079], [-33.539667, -70.6107815], [-33.5396459, -70.6107529], [-33.5396218, -70.610714], [-33.5396012, -70.6106725], [-33.5395794, -70.610621], [-33.539562, -70.6105672], [-33.5395514, -70.610523], [-33.5395436, -70.610478], [-33.5395256, -70.6103859], [-33.5395176, -70.6103544], [-33.5395039, -70.6103258], [-33.5394895, -70.6103062], [-33.5394723, -70.6102899], [-33.539453, -70.6102775], [-33.5393264, -70.6102671], [-33.5392454, -70.6102604], [-33.539173, -70.610252], [-33.5390763, -70.6102306], [-33.5390045, -70.6102079], [-33.538934, -70.6101799], [-33.538865, -70.6101467], [-33.5387857, -70.6101001], [-33.5382083, -70.6097377], [-33.5379912, -70.6095992], [-33.5377338, -70.6094386], [-33.5376385, -70.609387], [-33.5376087, -70.6093732], [-33.5375519, -70.6093495], [-33.5373952, -70.6092966], [-33.5373811, -70.6092918], [-33.5372992, -70.6092611], [-33.5372191, -70.6092241], [-33.5371335, -70.6091818], [-33.5370536, -70.6091288], [-33.5369703, -70.6090739], [-33.5367087, -70.6089044], [-33.536583, -70.6088231], [-33.5356708, -70.6082243], [-33.5355752, -70.6081606], [-33.5354047, -70.608047], [-33.5353134, -70.6079863], [-33.5352231, -70.6079259], [-33.5346547, -70.607547], [-33.5342701, -70.6072821], [-33.5342024, -70.6072378], [-33.5338889, -70.6070327], [-33.5332403, -70.6066156], [-33.5331656, -70.6065694], [-33.5329952, -70.6064634], [-33.5328588, -70.6063769], [-33.5324997, -70.6061404], [-33.5318587, -70.6057183], [-33.5313343, -70.6053709], [-33.5312422, -70.6053097], [-33.5311683, -70.6052607], [-33.5302611, -70.6046683], [-33.5298429, -70.6044022], [-33.5294022, -70.6041178], [-33.5292775, -70.6040367], [-33.5289113, -70.6037939], [-33.5287985, -70.6037436], [-33.5285064, -70.6035318], [-33.5284145, -70.6034716], [-33.5281674, -70.6033098], [-33.5281339, -70.6032873], [-33.5281146, -70.6032737], [-33.5277813, -70.6030459], [-33.5270786, -70.6025893], [-33.5266537, -70.6023094], [-33.5255503, -70.6015496], [-33.5255116, -70.6015229], [-33.5253797, -70.6014329], [-33.5252663, -70.6013465], [-33.5251633, -70.6012566], [-33.5250124, -70.6011144], [-33.5249009, -70.6010058], [-33.5247927, -70.6008925], [-33.5246769, -70.6007615], [-33.5245655, -70.6006252], [-33.524437, -70.6004636], [-33.5243142, -70.6002957], [-33.5242255, -70.6001648], [-33.5241403, -70.6000306], [-33.5241137, -70.5999859], [-33.524092, -70.5999492], [-33.5240587, -70.5998932], [-33.5239274, -70.5996875], [-33.5237949, -70.5994789], [-33.5234942, -70.5990055], [-33.5233533, -70.5987976], [-33.5231928, -70.5986005], [-33.523169, -70.5985707], [-33.5231477, -70.5985439], [-33.5231005, -70.5984834], [-33.5230559, -70.5984369], [-33.5229255, -70.5982975], [-33.5228848, -70.5982562], [-33.522811, -70.5981787], [-33.5227334, -70.598104], [-33.5225712, -70.5979581], [-33.5224644, -70.5978656], [-33.5223285, -70.5977591], [-33.5221751, -70.5976399], [-33.522151, -70.5976241], [-33.5220933, -70.5975819], [-33.5220449, -70.5975496], [-33.5219641, -70.5974914], [-33.5218456, -70.5974223], [-33.5217796, -70.5973855], [-33.5217221, -70.5973472], [-33.5215985, -70.5972641], [-33.5215141, -70.5971997], [-33.5212911, -70.5970321], [-33.5209786, -70.5967947], [-33.5200049, -70.5960429], [-33.5199601, -70.5960083], [-33.5199035, -70.5959646], [-33.5199649, -70.5959248], [-33.5205161, -70.5955676], [-33.5206633, -70.5954784], [-33.520694, -70.5954607], [-33.5207259, -70.5954462], [-33.5207797, -70.5954296], [-33.5208349, -70.5954221], [-33.5208904, -70.5954195], [-33.5212007, -70.5954048], [-33.521512, -70.5953901], [-33.5215813, -70.5953877], [-33.5226166, -70.595353], [-33.5226445, -70.5953522], [-33.5226999, -70.5953504], [-33.5227021, -70.5955755], [-33.5227877, -70.5955419], [-33.5228127, -70.5955321], [-33.5241297, -70.5949908], [-33.5242376, -70.5949452], [-33.5244404, -70.5948596], [-33.5248842, -70.594682], [-33.525507, -70.5944226], [-33.5256289, -70.5943718], [-33.5263554, -70.5940571], [-33.526391, -70.5940417], [-33.5264522, -70.5940152], [-33.5264547, -70.5941427], [-33.5265074, -70.5941352], [-33.5266324, -70.5941172], [-33.5267107, -70.5941038], [-33.5267833, -70.5940877], [-33.5268621, -70.5940602], [-33.5269918, -70.5940066], [-33.5271282, -70.5939502], [-33.5272501, -70.5938999], [-33.5273596, -70.593861], [-33.5274608, -70.5938295], [-33.5275737, -70.5937886], [-33.5277241, -70.5937296], [-33.528298, -70.593486], [-33.5283537, -70.5934624], [-33.5283633, -70.5938272], [-33.5283681, -70.5940095], [-33.5283743, -70.5942477], [-33.5283859, -70.5946883], [-33.5283921, -70.5949244], [-33.5284149, -70.5956818], [-33.5284159, -70.5957164], [-33.5284189, -70.595817], [-33.5284284, -70.5959331], [-33.5285317, -70.5958903], [-33.5285638, -70.595877], [-33.5287526, -70.5957989], [-33.5294392, -70.5956995], [-33.5302138, -70.5953886], [-33.5302487, -70.5953745], [-33.5303299, -70.5953473], [-33.5304015, -70.595317], [-33.5305142, -70.5952694], [-33.5308836, -70.5951132], [-33.5310514, -70.5950422], [-33.5315676, -70.5948239], [-33.5324912, -70.5944333], [-33.5330029, -70.594217], [-33.533818, -70.5938723], [-33.5338498, -70.5938588], [-33.5339671, -70.5938092], [-33.5348008, -70.5934237], [-33.5351352, -70.5932697], [-33.5352212, -70.5932309], [-33.5355454, -70.5930846], [-33.535577, -70.5930703], [-33.5356462, -70.5930391], [-33.5357193, -70.5930041], [-33.5357879, -70.5929728], [-33.5371455, -70.5923527], [-33.5379379, -70.5919907], [-33.5386261, -70.5916762], [-33.5394259, -70.5913108], [-33.5394609, -70.5912948], [-33.539562, -70.5912486], [-33.5396764, -70.5911965], [-33.5407452, -70.5907101], [-33.5413586, -70.5904307], [-33.5419768, -70.5901503], [-33.5423962, -70.5899601], [-33.5426826, -70.5898303], [-33.5432676, -70.589565], [-33.5433171, -70.5895426], [-33.5434259, -70.5894932], [-33.5435126, -70.589455], [-33.5436393, -70.5893991], [-33.5439606, -70.5892574], [-33.5445427, -70.5889957], [-33.5449575, -70.5888092], [-33.5466664, -70.5880711], [-33.5469444, -70.5879486], [-33.5470039, -70.587923], [-33.5470282, -70.5879125], [-33.547098, -70.5878824], [-33.5471919, -70.5878442], [-33.5472643, -70.5878185], [-33.5473669, -70.5877822], [-33.5475188, -70.5877409], [-33.5476528, -70.5877109], [-33.5477876, -70.5876866], [-33.5480002, -70.5876498], [-33.5487368, -70.5875244], [-33.5495593, -70.5873849], [-33.549997, -70.5873082], [-33.5501026, -70.5872897], [-33.5501349, -70.587284], [-33.5502123, -70.5872704], [-33.5503119, -70.5872536], [-33.550818, -70.5871675], [-33.5514984, -70.5870518], [-33.5522153, -70.5869295], [-33.5523914, -70.5869014], [-33.5525316, -70.5868806], [-33.5525942, -70.5868739], [-33.5526468, -70.5868705], [-33.5527351, -70.5868679], [-33.5528116, -70.5868611], [-33.5529073, -70.5868506], [-33.5532537, -70.5867955], [-33.5532772, -70.5867917], [-33.5533805, -70.5867753], [-33.5534856, -70.5867569], [-33.553643, -70.5867294], [-33.5538288, -70.5867015], [-33.5539539, -70.586675], [-33.5542545, -70.5866224], [-33.5543634, -70.5865996], [-33.5544607, -70.5865775], [-33.5545764, -70.5865453], [-33.5546937, -70.5865125], [-33.5547975, -70.58649], [-33.5554128, -70.5863802], [-33.5563108, -70.5862258], [-33.5571489, -70.5860818], [-33.5571781, -70.5860769], [-33.5572576, -70.5860636], [-33.5573488, -70.5860474], [-33.5584895, -70.585845], [-33.5594531, -70.5856835], [-33.5595447, -70.5856681], [-33.5595732, -70.5856633], [-33.5596546, -70.5856497], [-33.5597315, -70.5856361], [-33.5601878, -70.5855536], [-33.5603414, -70.5855254], [-33.5605035, -70.5855019], [-33.5606429, -70.5854846], [-33.5606788, -70.5854801], [-33.5607498, -70.5854713], [-33.5608374, -70.585462], [-33.5608968, -70.5854557], [-33.5610502, -70.5854354], [-33.5612634, -70.5854], [-33.5613601, -70.5853846], [-33.5614925, -70.5853584], [-33.5617462, -70.5853021], [-33.5619546, -70.5852585], [-33.562234, -70.5852039], [-33.5623747, -70.5851781], [-33.5625563, -70.5851472], [-33.5630955, -70.5850554], [-33.5634757, -70.5849932], [-33.5637118, -70.5849546], [-33.5637462, -70.5849489], [-33.5638349, -70.5849344], [-33.5639111, -70.5849213], [-33.5641683, -70.5848769], [-33.5647848, -70.5847645], [-33.5651197, -70.5847034], [-33.5655938, -70.5846159], [-33.5658645, -70.5845659], [-33.5659042, -70.5845586], [-33.5659667, -70.584547], [-33.5660526, -70.5845308], [-33.5670847, -70.5843366], [-33.567109, -70.584332], [-33.5671789, -70.5843199], [-33.5680661, -70.5841519], [-33.568422, -70.5840871], [-33.56855, -70.584067], [-33.56866, -70.5840522], [-33.5687619, -70.584042], [-33.5687914, -70.584039], [-33.5688746, -70.5840307], [-33.5689556, -70.584022], [-33.5690517, -70.5840086], [-33.5694205, -70.5839409], [-33.5695238, -70.5839168], [-33.5696127, -70.5838906], [-33.5697166, -70.5838537], [-33.5697847, -70.5838309], [-33.5698898, -70.5838048], [-33.5700557, -70.5837686], [-33.5714925, -70.5834996], [-33.5715173, -70.583495], [-33.5715966, -70.5834802], [-33.5716723, -70.5834658], [-33.5725179, -70.5833014], [-33.5739556, -70.5830217], [-33.573984, -70.5830161], [-33.5740767, -70.5829981], [-33.5741729, -70.5829808], [-33.5758221, -70.5826849], [-33.5764153, -70.5825649], [-33.5776665, -70.5823138], [-33.5782723, -70.5822007], [-33.5791597, -70.5820261], [-33.5792576, -70.582007], [-33.5793169, -70.5819954], [-33.5795974, -70.5819406], [-33.5798494, -70.5818917], [-33.5806633, -70.5817334], [-33.5812471, -70.5816114], [-33.5814038, -70.5815788], [-33.5815967, -70.5815384], [-33.5816867, -70.5815196], [-33.5817705, -70.5815021], [-33.5819127, -70.5814699], [-33.5823788, -70.5813645], [-33.5826978, -70.5812987], [-33.5829397, -70.581248], [-33.5837944, -70.5810577], [-33.5845901, -70.5809017], [-33.5858548, -70.5806444], [-33.5859965, -70.5806156], [-33.5861395, -70.5805908], [-33.5862345, -70.5805787], [-33.5863931, -70.5805613], [-33.5865026, -70.5805466], [-33.5867193, -70.5805103], [-33.5875425, -70.5803339], [-33.5876183, -70.5803181], [-33.587704, -70.5803002], [-33.5884448, -70.5801462], [-33.5885862, -70.5801208], [-33.5887068, -70.580104], [-33.5888275, -70.5800926], [-33.5889465, -70.5800839], [-33.5890476, -70.5800725], [-33.5891487, -70.5800577], [-33.5892593, -70.5800386], [-33.5892922, -70.5800329], [-33.5899223, -70.5799136], [-33.5906396, -70.5797712], [-33.5910102, -70.5796976], [-33.5910386, -70.5796919], [-33.5912179, -70.5796581], [-33.5918088, -70.5795366], [-33.5922444, -70.5794513], [-33.592292, -70.579442], [-33.5923186, -70.5794368], [-33.5929341, -70.5793121], [-33.5931196, -70.5792772], [-33.5941346, -70.5790746], [-33.594245, -70.5790526], [-33.5943747, -70.5790257], [-33.5954851, -70.5787964], [-33.5956068, -70.5787723], [-33.5957409, -70.5787515], [-33.5958906, -70.578728], [-33.5960849, -70.5786952], [-33.5963855, -70.5786372], [-33.5972321, -70.578456], [-33.5978789, -70.5783126], [-33.5979121, -70.5783052], [-33.5979861, -70.5782888], [-33.5980925, -70.5782633], [-33.5982191, -70.5782298], [-33.5982747, -70.5782157], [-33.5983515, -70.5781963], [-33.5985313, -70.5781547], [-33.598915, -70.5780763], [-33.5997411, -70.5779112], [-33.6004355, -70.5777733], [-33.6004923, -70.5777617], [-33.600656, -70.5777286], [-33.6007393, -70.5777117], [-33.6014563, -70.5775655], [-33.6020991, -70.5774345], [-33.6022731, -70.5773961], [-33.6028358, -70.577272], [-33.6029106, -70.5772555], [-33.6030162, -70.5772367], [-33.6035243, -70.5771381], [-33.6039332, -70.5770587], [-33.604216, -70.5770009], [-33.604262, -70.5769915], [-33.6043607, -70.5769718], [-33.6046942, -70.5769036], [-33.6047541, -70.5768914], [-33.6053737, -70.57677], [-33.6057622, -70.5766921], [-33.6058363, -70.5766773], [-33.6059, -70.5766635], [-33.6061381, -70.5766152], [-33.606665, -70.5765148], [-33.6071053, -70.5764163], [-33.6071741, -70.5764008], [-33.607267, -70.5763815], [-33.6077459, -70.5762802], [-33.6077959, -70.5762696], [-33.6078504, -70.5762591], [-33.6080217, -70.576226], [-33.6081574, -70.5761983], [-33.6086719, -70.5760948], [-33.6092523, -70.5759781]],
+                {"bubblingMouseEvents": true, "color": "#8c564b", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "#8c564b", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.9, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            poly_line_8c1b293fa831d16b8d79c6d52529888b.bindTooltip(
+                `<div>
+                     🚙 Ruta V403
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            poly_line_8c1b293fa831d16b8d79c6d52529888b.setText(
+                " \u25b6   \u25b6   \u25b6   \u25b6 ",
+                {
+  "repeat": true,
+  "center": false,
+  "below": false,
+  "offset": 7,
+  "orientation": 0,
+  "attributes": {
+  "fill": "#8c564b",
+  "font-weight": "bold",
+  "font-size": "11",
+},
+}
+            );
+        
+    
+            var marker_93e23b8606f26e25e20e3ae336cac6d3 = L.marker(
+                [-33.5199035, -70.5959646],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_d975ea156afac8167924becb949f6ec8 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#34495e;width:30px;height:30px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003eM1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c562fcd30ddbc330d380a81684a4e665 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ac279ea068334103f05286f7a2e700a0 = $(`<div id="html_ac279ea068334103f05286f7a2e700a0" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h4 style='margin:0;color:#34495e'>Visita de metro</h4><p><strong>Estación:</strong> VICUÑA MACKENNA L4</p><p><strong>t(modelo ×1.40):</strong> 44.7 min</p></div></div>`)[0];
+                popup_c562fcd30ddbc330d380a81684a4e665.setContent(html_ac279ea068334103f05286f7a2e700a0);
+            
+        
+
+        marker_93e23b8606f26e25e20e3ae336cac6d3.bindPopup(popup_c562fcd30ddbc330d380a81684a4e665)
+        ;
+
+        
+    
+    
+            marker_93e23b8606f26e25e20e3ae336cac6d3.bindTooltip(
+                `<div>
+                     Metro VICUÑA MACKENNA L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_93e23b8606f26e25e20e3ae336cac6d3.setIcon(div_icon_d975ea156afac8167924becb949f6ec8);
+            
+    
+            var marker_c487bd3ff9d720c81ef4cf56cdb30f9d = L.marker(
+                [-33.6092523, -70.5759781],
+                {
+}
+            ).addTo(feature_group_8c6ec8790f65bce69cfb669096352e38);
+        
+    
+            var div_icon_f0251c1554e5230d2127dc9fed80c290 = L.divIcon({
+  "html": "\u003cdiv style=\u0027background-color:#27ae60;width:35px;height:35px;border-radius:50%;border:3px solid white;box-shadow:0 2px 5px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;color:white;font-weight:bold;font-size:14px;\u0027\u003e\ud83c\udfc1\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ed9bddda404e30dff17fecc50efb290f = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_158a5763ae7fb761bbfacf76d9e26dcc = $(`<div id="html_158a5763ae7fb761bbfacf76d9e26dcc" style="width: 100.0%; height: 100.0%;"><div style='font-family: Arial'><h4 style='margin:0;color:#27ae60'>Metro final</h4><p><strong>Estación:</strong> PLAZA PUENTE ALTO L4</p><p><strong>t(modelo ×1.40):</strong> 62.3 min</p></div></div>`)[0];
+                popup_ed9bddda404e30dff17fecc50efb290f.setContent(html_158a5763ae7fb761bbfacf76d9e26dcc);
+            
+        
+
+        marker_c487bd3ff9d720c81ef4cf56cdb30f9d.bindPopup(popup_ed9bddda404e30dff17fecc50efb290f)
+        ;
+
+        
+    
+    
+            marker_c487bd3ff9d720c81ef4cf56cdb30f9d.bindTooltip(
+                `<div>
+                     Final PLAZA PUENTE ALTO L4
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c487bd3ff9d720c81ef4cf56cdb30f9d.setIcon(div_icon_f0251c1554e5230d2127dc9fed80c290);
+            
+    
+            feature_group_8c6ec8790f65bce69cfb669096352e38.addTo(map_c4f10200e5f3ca6f46f01edb95a1f4bc);
+        
+    
+            var layer_control_8d6bf145d3cee2d6c02e1961a369eb83_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_624bcb438e1c7e8ed1fd8077a2b01904,
+                    "Ruta V403" : tile_layer_9f8ef4953a1d12b40bffe5ed8d50b697,
+                },
+                overlays :  {
+                    "Estaciones de Metro" : feature_group_a3f8c5d524b2bb17331acf7f27149ea5,
+                    "\ud83d\ude99 V403 (Mediano)" : feature_group_8c6ec8790f65bce69cfb669096352e38,
+                },
+            };
+            let layer_control_8d6bf145d3cee2d6c02e1961a369eb83 = L.control.layers(
+                layer_control_8d6bf145d3cee2d6c02e1961a369eb83_layers.base_layers,
+                layer_control_8d6bf145d3cee2d6c02e1961a369eb83_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_c4f10200e5f3ca6f46f01edb95a1f4bc);
+
+        
+    
+            var tile_layer_4063dcdb41318b58dd45822d0f64568e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detect_retina": false, "max_native_zoom": 19, "max_zoom": 19, "min_zoom": 0, "no_wrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+            var mini_map_2167aca7f0262fa98187f151b38f269d = new L.Control.MiniMap(
+                tile_layer_4063dcdb41318b58dd45822d0f64568e,
+                {
+  "position": "bottomright",
+  "width": 150,
+  "height": 150,
+  "collapsedWidth": 25,
+  "collapsedHeight": 25,
+  "zoomLevelOffset": -5,
+  "centerFixed": false,
+  "zoomAnimation": false,
+  "toggleDisplay": true,
+  "autoToggleDisplay": false,
+  "minimized": false,
+}
+            );
+            map_c4f10200e5f3ca6f46f01edb95a1f4bc.addControl(mini_map_2167aca7f0262fa98187f151b38f269d);
+        
+</script>
+</html>
